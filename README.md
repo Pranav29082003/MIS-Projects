@@ -9,7 +9,7 @@ Welcome to my **MIS Projects Portfolio**! This repository showcases business-foc
 The objective of this repository is to build a professional portfolio of MIS projects that demonstrate practical skills in:
 
 - Inventory Management
-- Procurement Analysis
+- Sales MIS & Business Performance Reporting System
 - HR Reporting
 - Finance Reporting
 - Customer Service Analytics
@@ -40,7 +40,7 @@ These projects are designed to reflect real-world business scenarios commonly ha
 | Project | Status | Description |
 |---------|--------|-------------|
 | 📦 Inventory Management & MIS Dashboard | ✅ Done | Inventory tracking, stock monitoring, reorder analysis, supplier performance, and inventory KPIs. |
-| 🛒 Procurement MIS Dashboard | 🔜 Planned | Purchase order analysis, supplier evaluation, procurement KPIs, and spending insights. |
+| 🛒 Sales MIS Dashboard | ✅ Done | Daily-Monthly Sale analysis, Regionwise Sales, Sales KPIs, and management insights. |
 | 👥 HR MIS Dashboard | 🔜 Planned | Employee reporting, attendance, workforce analytics, and HR KPIs. |
 | 💰 Finance MIS Dashboard | 🔜 Planned | Revenue, expenses, profitability, and financial performance reporting. |
 | 🎧 Customer Service MIS Dashboard | 🔜 Planned | Complaint tracking, service performance, response time, and customer satisfaction analysis. |
@@ -86,7 +86,7 @@ These projects are designed to reflect real-world business scenarios commonly ha
 MIS-Projects/
 │
 ├── Inventory-Management-MIS-Dashboard/
-├── Procurement-MIS-Dashboard/
+├── Sales-MIS-Dashboard/
 ├── HR-MIS-Dashboard/
 ├── Finance-MIS-Dashboard/
 ├── Customer-Service-MIS-Dashboard/
