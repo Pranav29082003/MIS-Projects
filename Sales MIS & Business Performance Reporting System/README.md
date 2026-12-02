@@ -112,7 +112,7 @@ Developed an executive dashboard to provide a consolidated view of business perf
 - Total Sales
 - Total Profit
 - Total Orders
-- Average Order Value (AOV)
+- Average Profit
 - Profit Margin
 - Average Discount
 
@@ -127,7 +127,7 @@ Developed an executive dashboard to provide a consolidated view of business perf
 **Interactive Filters:**
 
 - Region
-- Category
+- Sub-Category
 - Year
 
 ### 5. Management Insights & Business Analysis
@@ -152,7 +152,7 @@ The analysis covered:
 | Total Sales | 14,956,982 |
 | Total Profit | 3,747,121.20 |
 | Total Orders | 9,994 |
-| Average Order Value | 1,496.60 |
+| Average Profit | 379 |
 | Profit Margin | 25.05% |
 | Average Discount | 22.68% |
 
